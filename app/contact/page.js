@@ -1,0 +1,188 @@
+"use client";
+
+import { useEffect,useState } from "react";
+import { FaEnvelope, FaMapMarkerAlt, FaUsers } from "react-icons/fa";
+import CardSwap from "../components/CardSwap/CardSwap";
+import { useTheme } from "../context/ThemeContext";
+
+export default function Contact() {
+  const { theme } = useTheme();
+  const [form, setForm] = useState({ name: "", email: "", message: "" });
+  const [status, setStatus] = useState("idle");
+
+  const cardBg = "rgba(10, 18, 50, 0.85)";
+
+  const contactCards = [
+    {
+      className: "card-email",
+      style: { background: cardBg },
+      content: (
+        <div className="p-6 space-y-3">
+          <div className="text-cyan-400">
+            <FaEnvelope className="w-8 h-8" />
+          </div>
+          <h3 className="text-lg font-semibold">Email</h3>
+          <p className="text-sm text-zinc-400">2000chanmyae@gmail.com</p>
+          <p className="text-xs text-zinc-500">I&apos;ll respond within 24h</p>
+        </div>
+      ),
+    },
+    {
+      className: "card-location",
+      style: { background: cardBg },
+      content: (
+        <div className="p-6 space-y-3">
+          <div className="text-purple-400">
+            <FaMapMarkerAlt className="w-8 h-8" />
+          </div>
+          <h3 className="text-lg font-semibold">Location</h3>
+          <p className="text-sm text-zinc-400">Myanmar</p>
+          <p className="text-xs text-zinc-500">Available for remote work</p>
+        </div>
+      ),
+    },
+    {
+      className: "card-social",
+      style: { background: cardBg },
+      content: (
+        <div className="p-6 space-y-3">
+          <div className="text-pink-400">
+            <FaUsers className="w-8 h-8" />
+          </div>
+          <h3 className="text-lg font-semibold">Social</h3>
+          <p className="text-sm text-zinc-400">GitHub · Facebook</p>
+          <p className="text-xs text-zinc-500">Let&apos;s connect!</p>
+        </div>
+      ),
+    },
+  ];
+    const [isMobile, setIsMobile] = useState(false);
+  const handleChange = (e) => {
+    setForm({ ...form, [e.target.id]: e.target.value });
+  };
+
+    useEffect(() => {
+    const checkScreen = () => {
+      setIsMobile(window.innerWidth < 768);
+    };
+
+    checkScreen();
+    window.addEventListener("resize", checkScreen);
+
+    return () => window.removeEventListener("resize", checkScreen);
+  }, []);
+
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+    setStatus("sending");
+
+    try {
+      const res = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(form),
+      });
+
+      const data = await res.json();
+
+      if (res.ok) {
+        setStatus("success");
+        setForm({ name: "", email: "", message: "" });
+      } else {
+        setStatus("error");
+        console.error(data.error);
+      }
+    } catch {
+      setStatus("error");
+    }
+  };
+
+  return (
+    <div className="max-w-7xl mx-auto px-4 pt-20 lg:pt-30 overflow-hidden" >
+      <div className="flex flex-col lg:flex-row items-center gap-12 mx-auto">
+        <div className=" w-full">
+          <div className="max-w-lg mx-auto lg:mx-0 space-y-4 rounded-xl bg-white/40 dark:bg-white/10 backdrop-blur-xl p-6 border border-zinc-300/50 dark:border-zinc-700/50 shadow-lg shadow-zinc-900/10 dark:shadow-black/30">
+            <h1 className="text-4xl lg:text-5xl font-bold tracking-tight">Get in Touch</h1>
+            <p className="text-zinc-600 dark:text-zinc-400">
+              Have a question, project idea, or just want to say hi? Feel free to reach out.
+            </p>
+          {status === "success" && (
+            <p className="mb-6 text-green-600 dark:text-green-400 font-medium">
+              Message sent successfully! I&apos;ll get back to you soon.
+            </p>
+          )}
+
+          {status === "error" && (
+            <p className="mb-6 text-red-600 dark:text-red-400 font-medium">
+              Something went wrong. Please try again later.
+            </p>
+          )}
+
+          <form onSubmit={handleSubmit} className="space-y-4">
+            <div>
+              <label htmlFor="name" className="block text-sm font-bold mb-1">
+                Name
+              </label>
+              <input
+                type="text"
+                id="name"
+                value={form.name}
+                onChange={handleChange}
+                required
+                className="w-full rounded-lg border-b-3 border-zinc-300 dark:border-zinc-700 bg-transparent px-4 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-zinc-900 dark:focus:ring-zinc-100"
+                placeholder="Your name"
+              />
+            </div>
+            <div>
+              <label htmlFor="email" className="block text-sm font-medium mb-1">
+                Email
+              </label>
+              <input
+                type="email"
+                id="email"
+                value={form.email}
+                onChange={handleChange}
+                required
+                className="w-full rounded-lg border-b-3 border-zinc-300 dark:border-zinc-700 bg-transparent px-4 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-zinc-900 dark:focus:ring-zinc-100"
+                placeholder="you@example.com"
+              />
+            </div>
+            <div>
+              <label htmlFor="message" className="block text-sm font-medium mb-1">
+                Message
+              </label>
+              <textarea
+                id="message"
+                rows={5}
+                value={form.message}
+                onChange={handleChange}
+                required
+                className="w-full rounded-lg border-b-3 border-zinc-300 dark:border-zinc-700 bg-transparent px-4 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-zinc-900 dark:focus:ring-zinc-100 resize-none"
+                placeholder="Your message"
+              />
+            </div>
+            <button
+              type="submit"
+              disabled={status === "sending"}
+              className="inline-flex h-11 items-center justify-center rounded-lg bg-zinc-900 px-6 text-sm font-medium text-white transition-colors hover:bg-zinc-700 disabled:opacity-50 dark:bg-zinc-100 dark:text-zinc-900 dark:hover:bg-zinc-300"
+            >
+              {status === "sending" ? "Sending..." : "Send Message"}
+            </button>
+          </form>
+            </div>
+          </div>
+
+            <div className="relative w-full lg:w-[400px] h-[350px] flex justify-center items-center flex-shrink-0 mx-auto lg:mt-16 pr-12">
+         <CardSwap
+          width={isMobile ? 260 : 340}
+          height={isMobile ? 190 : 250}
+          cardDistance={isMobile ? 35 : 50}
+          verticalDistance={isMobile ? 40 : 60}
+          delay={4000}
+          cards={contactCards}
+        />
+    </div>
+      </div>
+      </div>
+  );
+}

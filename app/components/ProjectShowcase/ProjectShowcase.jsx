@@ -1,0 +1,52 @@
+"use client";
+import { motion } from "framer-motion";
+import Image from "next/image";
+import Link from "next/link";
+import Tag from "@/app/components/Tag/Tag";
+
+export default function ProjectShowcase({ items }) {
+  return (
+    <div className="space-y-4 py-12 px-4 max-w-6xl mx-auto overflow-hidden">
+      {items.map((item, i) => {
+        return (
+          <motion.div
+            key={i}
+            initial={{ opacity: 0, y: 60 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.6, ease: "easeOut" }}
+            className="flex flex-col lg:flex-row items-center gap-1 lg:gap-16 border border-gray-300 dark:border-gray-600 rounded-2xl p-6"
+          >
+            <div className="flex-1 w-full">
+              <div className="h-64 lg:h-80 flex items-center justify-center overflow-hidden rounded-xl">
+                <Image
+                  src={item.image}
+                  alt={item.title}
+                  width={800}
+                  height={800}
+                  className="object-cover"
+                />
+              </div>
+            </div>
+            <div className="flex-1 space-y-4 text-center lg:text-left">
+              <h3 className="text-2xl font-bold">{item.title}</h3>
+              <p className="text-zinc-600 dark:text-[#2E1065] leading-relaxed">{item.description}</p>
+              {item.tags && (
+                <div className="flex flex-wrap gap-2 justify-center lg:justify-start">
+                  {item.tags.map((tag) => (
+                    <Tag key={tag}>{tag}</Tag>
+                  ))}
+                </div>
+              )}
+              {item.slug && (
+                <Link href={"/projects/" + item.slug} className="inline-block mt-3 px-5 py-2 rounded-full bg-purple-600 hover:bg-purple-700 text-white text-sm font-medium transition-colors">
+                  View Details →
+                </Link>
+              )}
+            </div>
+          </motion.div>
+        );
+      })}
+    </div>
+  );
+}
