@@ -21,9 +21,9 @@ export default function Contact() {
           <div className="text-cyan-400">
             <FaEnvelope className="w-8 h-8" />
           </div>
-          <h3 className="text-lg font-semibold">Email</h3>
-          <p className="text-sm text-zinc-400">2000chanmyae@gmail.com</p>
-          <p className="text-xs text-zinc-500">I&apos;ll respond within 24h</p>
+          <h3 className="text-lg text-white font-semibold">Email</h3>
+          <p className="text-sm text-white">2000chanmyae@gmail.com</p>
+          <p className="text-xs text-white">I&apos;ll respond within 24h</p>
         </div>
       ),
     },
@@ -35,9 +35,9 @@ export default function Contact() {
           <div className="text-purple-400">
             <FaMapMarkerAlt className="w-8 h-8" />
           </div>
-          <h3 className="text-lg font-semibold">Location</h3>
-          <p className="text-sm text-zinc-400">Myanmar</p>
-          <p className="text-xs text-zinc-500">Available for remote work</p>
+          <h3 className="text-lg text-white font-semibold">Location</h3>
+          <p className="text-sm text-white">Myanmar</p>
+          <p className="text-xs text-white">Available for remote work</p>
         </div>
       ),
     },
@@ -49,9 +49,9 @@ export default function Contact() {
           <div className="text-pink-400">
             <FaUsers className="w-8 h-8" />
           </div>
-          <h3 className="text-lg font-semibold">Social</h3>
-          <p className="text-sm text-zinc-400">GitHub · Facebook</p>
-          <p className="text-xs text-zinc-500">Let&apos;s connect!</p>
+          <h3 className="text-lg text-white font-semibold">Social</h3>
+          <p className="text-sm text-white">GitHub · Facebook</p>
+          <p className="text-xs text-white">Let&apos;s connect!</p>
         </div>
       ),
     },
@@ -103,7 +103,7 @@ export default function Contact() {
         <div className=" w-full">
           <div className="max-w-lg mx-auto lg:mx-0 space-y-4 rounded-xl bg-white/40 dark:bg-white/10 backdrop-blur-xl p-6 border border-zinc-300/50 dark:border-zinc-700/50 shadow-lg shadow-zinc-900/10 dark:shadow-black/30">
             <h1 className="text-4xl lg:text-5xl font-bold tracking-tight">Get in Touch</h1>
-            <p className="text-zinc-600 dark:text-zinc-400">
+            <p className="text-zinc-600 dark:text-zinc-900">
               Have a question, project idea, or just want to say hi? Feel free to reach out.
             </p>
           {status === "success" && (

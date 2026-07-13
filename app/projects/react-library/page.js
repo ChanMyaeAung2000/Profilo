@@ -97,7 +97,7 @@ export default function ReactLibraryShowcase() {
           href="/projects"
           className="inline-flex items-center gap-1 mb-8 text-sm text-gray-500 dark:text-white hover:text-gray-700 dark:hover:text-gray-300 transition-colors"
         >
-          ← Back to Projects
+          ← Back 
         </Link>
 
         <div className="text-center mb-16">
@@ -117,7 +117,7 @@ export default function ReactLibraryShowcase() {
               href="https://www.npmjs.com/package/@chanmyaeoung/react_library"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-6 py-3 rounded-lg border border-zinc-300 dark:border-zinc-600 text-sm font-medium hover:bg-zinc-100 dark:hover:bg-zinc-800 transition-colors"
+              className="inline-flex items-center gap-2 px-6 py-3 rounded-lg border border-zinc-300 dark:border-zinc-600 text-sm font-medium hover:bg-zinc-100 dark:hover:bg-zinc-400 transition-colors"
             >
               <FiExternalLink /> View on npm
             </a>
@@ -129,15 +129,15 @@ export default function ReactLibraryShowcase() {
             <section key={comp.name} id={comp.name.toLowerCase()}>
               <div className="flex items-center gap-3 mb-2">
                 <h2 className="text-2xl font-bold">{comp.name}</h2>
-                <span className="text-xs bg-zinc-200 dark:bg-zinc-700 px-2 py-0.5 rounded-full font-mono">
+                <span className="text-gray-900 dark:text-white text-xs bg-zinc-200 dark:bg-zinc-700 px-2 py-1 rounded-full font-mono">
                   Component
                 </span>
               </div>
-              <p className="text-gray-600 dark:text-gray-400 mb-6">{comp.description}</p>
+              <p className="text-gray-900 dark:text-gray-900 mb-6">{comp.description}</p>
 
               <div className="grid md:grid-cols-2 gap-8">
                 <div>
-                  <h3 className="text-sm font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-3">
+                  <h3 className="text-sm font-semibold text-gray-900 dark:text-gray-900 uppercase tracking-wider mb-3">
                     Preview
                   </h3>
                   <div className="border border-zinc-200 dark:border-zinc-700 rounded-xl p-8 flex items-center justify-center min-h-[160px] bg-white dark:bg-zinc-900/50">
@@ -151,7 +151,7 @@ export default function ReactLibraryShowcase() {
 
                 <div>
                   <div className="flex items-center justify-between mb-3">
-                    <h3 className="text-sm font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider">
+                    <h3 className="text-sm font-semibold text-gray-500 dark:text-gray-900 uppercase tracking-wider">
                       Usage
                     </h3>
                     <button
@@ -173,7 +173,7 @@ export default function ReactLibraryShowcase() {
 
               {comp.props[0].name !== "—" && (
                 <div className="mt-6">
-                  <h3 className="text-sm font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-3">
+                  <h3 className="text-sm font-semibold text-gray-500 dark:text-gray-900 uppercase tracking-wider mb-3">
                     Props
                   </h3>
                   <div className="overflow-x-auto rounded-xl border border-zinc-200 dark:border-zinc-700">
@@ -188,11 +188,11 @@ export default function ReactLibraryShowcase() {
                       <tbody>
                         {comp.props.map((prop, i) => (
                           <tr key={prop.name} className="border-t border-zinc-200 dark:border-zinc-700">
-                            <td className="px-4 py-3 font-mono text-violet-600 dark:text-violet-400">
+                            <td className="px-4 py-3 font-mono text-grey-900 dark:text-violet-900">
                               {prop.name}
                             </td>
-                            <td className="px-4 py-3 text-gray-600 dark:text-gray-400">{prop.type}</td>
-                            <td className="px-4 py-3 font-mono text-gray-500">{prop.default}</td>
+                            <td className="px-4 py-3 text-gray-900 dark:text-gray-900">{prop.type}</td>
+                            <td className="px-4 py-3 font-mono text-gray-900">{prop.default}</td>
                           </tr>
                         ))}
                       </tbody>
@@ -204,7 +204,7 @@ export default function ReactLibraryShowcase() {
           ))}
         </div>
 
-        <div className="mt-20 p-8 rounded-xl bg-gradient-to-r from-violet-900/30 to-black border border-violet-500/20">
+        <div className="mt-20 p-8 rounded-xl bg-gradient-to-r from-violet-900/30 to-black/10 border border-violet-500/20">
           <h2 className="text-2xl font-bold mb-4">Quick Start</h2>
           <div className="space-y-3 font-mono text-sm">
             <div className="flex items-center gap-2">
@@ -212,12 +212,12 @@ export default function ReactLibraryShowcase() {
               <span>npm install @chanmyaeoung/react_library</span>
               <button
                 onClick={() => copyCode("npm install @chanmyaeoung/react_library", -1)}
-                className="ml-auto text-gray-500 hover:text-white"
+                className="ml-auto text-gray-900 hover:text-white"
               >
                 {copiedIndex === -1 ? <FiCheck className="text-green-400" /> : <FiCopy />}
               </button>
             </div>
-            <div className="flex items-center gap-2 text-gray-400">
+            <div className="flex items-center gap-2 text-gray-900">
               <span className="text-green-400">$</span>
               <span>import {"{ MyButton, Radio, MyTestComponent }"} from &quot;@chanmyaeoung/react_library&quot;;</span>
             </div>
