@@ -19,13 +19,21 @@ export default function ProjectShowcase({ items }) {
           >
             <div className="flex-1 w-full">
               <div className="h-64 lg:h-80 flex items-center justify-center overflow-hidden rounded-xl">
-                <Image
-                  src={item.image}
-                  alt={item.title}
-                  width={800}
-                  height={800}
-                  className="object-cover"
-                />
+                {item.image ? (
+                  <Image
+                    src={item.image}
+                    alt={item.title}
+                    width={800}
+                    height={800}
+                    className="object-cover"
+                  />
+                ) : (
+                  <div className={`w-full h-full flex items-center justify-center bg-gradient-to-br ${item.gradient || "from-violet-500 to-purple-500"}`}>
+                    <span className="text-6xl font-bold text-white/30 select-none">
+                      {"</>"}
+                    </span>
+                  </div>
+                )}
               </div>
             </div>
             <div className="flex-1 space-y-4 text-center lg:text-left">

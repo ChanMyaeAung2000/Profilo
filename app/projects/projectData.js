@@ -66,6 +66,18 @@ const projectDetailData = [
 
 export const showcaseItems = [
   {
+    slug: "react-library",
+    title: "@chanmyaeoung/react_library",
+    description: "My own React component design library — like a mini MUI. Built with Rollup, React 19, and Tailwind CSS v4. Includes Button, Radio, and more.",
+    longDescription: "A React component design library I built from scratch. Features customizable Button with hover effects, flexible Radio group with validation, and reusable components — all styled with Tailwind CSS v4 and bundled with Rollup.",
+    challenge: "Building a production-ready React component library that is lightweight, tree-shakeable, and easy to use while supporting custom styling via props.",
+    solution: "Used Rollup for bundling with peer dependency externalization, Tailwind CSS v4 for utility-first styling, and designed a clean prop API that lets consumers customize colors, styles, and behavior without touching the source.",
+    images: [],
+    gradient: "from-violet-500 to-purple-500",
+    tags: ["React", "Rollup", "Tailwind", "npm"],
+    image: "",
+  },
+  {
     slug: "sr-shipping",
     title: "Sr-Shipping",
     description: "A full-stack static shipping websiter platform built with Next.js, Tailwind CSS.",
