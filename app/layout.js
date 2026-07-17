@@ -3,7 +3,7 @@ import { ThemeProvider } from "@/app/context/ThemeContext";
 import BodyWrapper from "@/app/components/BodyWrapper";
 
 export const metadata = {
-  title: "Profilo",
+  title: "portfolio",
   description: "My personal portfolio website",
 };
 
