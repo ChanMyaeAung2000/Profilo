@@ -120,10 +120,10 @@ export const showcaseItems = [
     longDescription: "A visually stunning static website designed with modern aesthetics, smooth animations, and optimal performance.",
     challenge: "Creating a dynamic background when change juice photo,",
     solution: "Used react static generation, implemented CSS animations with Tailwind, optimized all assets with image, and followed mobile-first responsive design, mouse hover icon .",
-    images: ["/images/fanta.png", "/images/Fanta2.png", "/images/Fanta3.png","/images/Fanta4.png"],
+    images: ["/images/Fanta.png", "/images/Fanta2.png", "/images/Fanta3.png","/images/Fanta4.png"],
     gradient: "from-cyan-500 to-blue-500",
     tags: ["React", "Framer-motion", "Mouse Hover"],
-    image: "/images/fanta.png",
+    image: "/images/Fanta.png",
   },
 ];
 
