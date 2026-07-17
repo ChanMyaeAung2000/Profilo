@@ -36,7 +36,7 @@ export default function Experience() {
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5, delay: i * 0.15 }}
-          className="flex items-start gap-4 p-5 rounded-2xl border border-gray-200 dark:border-gray-700 bg-white/50 dark:bg-white/5"
+          className="flex items-start gap-4 p-5 rounded-2xl border dark:text-white border-gray-200 dark:border-gray-700 bg-white/50 dark:bg-white/5"
         >
           <span className="text-2xl">{exp.icon}</span>
           <div>
@@ -44,7 +44,7 @@ export default function Experience() {
               <h3 className="text-xl font-semibold">{exp.title}</h3>
               <Tag>{exp.period}</Tag>
             </div>
-            <p className="text-zinc-600 dark:text-[#2E1065] leading-relaxed">
+            <p className="text-dark dark:text-white leading-relaxed">
               {exp.description}
             </p>
           </div>

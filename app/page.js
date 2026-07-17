@@ -48,7 +48,7 @@ export default function Home() {
             delay={250}
             direction="top"
             animateBy="words"
-            className="text-5xl font-bold tracking-tight mb-4 justify-center lg:justify-start"
+            className="text-5xl font-bold tracking-tight mb-4 justify-center lg:justify-start dark:text-[#ffff]"
           />
           <BlurText
             text="A passionate developer building modern web experiences. Welcome to my little corner of the internet."
@@ -56,7 +56,7 @@ export default function Home() {
             direction="top"
             animateBy="words"
             stepDuration={0.2}
-            className="text-lg  max-w-lg mb-8 justify-center lg:justify-start"
+            className="text-lg  max-w-lg mb-8 justify-center lg:justify-start tart dark:text-[#ffff]"
           />
           <motion.div 
             initial={{ opacity: 0, y: 100 }}
@@ -75,7 +75,7 @@ export default function Home() {
             <a
               href="/ChanMyaeAung.pdf"
               download
-              className="cursor-target inline-flex h-11 items-center justify-center rounded-lg border border-zinc-300 px-6 text-sm font-medium transition-colors hover:bg-zinc-100 dark:border-zinc-700 dark:hover:bg-zinc-300"
+              className="cursor-target tart dark:text-[#ffff]  inline-flex h-11 items-center justify-center rounded-lg border border-zinc-300 px-6 text-sm font-medium transition-colors hover:bg-zinc-100 dark:border-zinc-700 dark:hover:bg-zinc-600 "
             >
               <FaDownload className="w-4 h-4 mr-2" />
               Download CV
@@ -87,14 +87,14 @@ export default function Home() {
               href="https://github.com/ChanMyaeAung2000"
               target="_blank"
               rel="noopener noreferrer"
-              className="cursor-target text-zinc-600 hover:text-zinc-900 dark:text-[#2E1065] dark:hover:text-white transition-colors"
+              className="cursor-target text-zinc-600 hover:text-zinc-900 dark:text-white dark:hover:text-white transition-colors"
             >
               <FaGithub size={25}/>
             </a>
 
           <Link
             href="/contact"
-            className="cursor-target text-zinc-600 hover:text-zinc-900 dark:text-[#2E1065] dark:hover:text-white transition-colors"
+            className="cursor-target text-zinc-600 hover:text-zinc-900 dark:text-white dark:hover:text-white transition-colors"
           >
             <MdEmail size={25}/>
           </Link>
@@ -103,7 +103,7 @@ export default function Home() {
                 href="https://www.facebook.com/share/18RrivqffL/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="cursor-target text-zinc-600 hover:text-zinc-900 dark:text-[#2E1065] dark:hover:text-white transition-colors"
+                className="cursor-target text-zinc-600 hover:text-zinc-900 dark:text-white dark:hover:text-white transition-colors"
               >
                 <FaFacebook size={25}/>
               </a>
@@ -139,7 +139,7 @@ export default function Home() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: i * 0.08, ease: "easeOut" }}
-            className="flex items-center gap-2 rounded-full border border-zinc-300/50 dark:border-zinc-600/50 px-4 py-2 text-sm font-medium backdrop-blur-sm bg-white/40 dark:bg-zinc-900/40 transition-transform hover:scale-110"
+            className="flex items-center gap-2 rounded-full border border-zinc-300/50 dark:border-zinc-600/50 px-4 py-2 text-sm font-medium backdrop-blur-sm bg-white/40 dark:bg-zinc-900/40 dark:text-white transition-transform hover:scale-110"
           >
             <span
               className="h-2.5 w-2.5 rounded-full"

@@ -173,7 +173,8 @@ const PillNav = ({
         <div
           ref={navItemsRef}
           className="relative items-center rounded-full hidden md:flex"
-          style={{ height: "var(--nav-h)", background: "var(--base, #000)" }}
+          style={{ height: "var(--nav-h)"}}
+          // style={{ height: "var(--nav-h)", background: "var(--base, #000)" }}
         >
           <ul role="menubar" className="list-none flex items-stretch m-0 p-[3px] h-full" style={{ gap: "var(--pill-gap)" }}>
             {items.map((item, i) => {
@@ -235,7 +236,7 @@ const PillNav = ({
           aria-label="Toggle menu"
           aria-expanded={isMobileMenuOpen}
           className="md:hidden rounded-full border-0 flex flex-col items-center justify-center gap-1 cursor-pointer p-0 relative"
-          style={{ width: "var(--nav-h)", height: "var(--nav-h)", background: "var(--base, #000)" }}
+          style={{ width: "var(--nav-h)", height: "var(--nav-h)" }}
         >
           <span className="hamburger-line w-4 h-0.5 rounded origin-center" style={{ background: "var(--pill-bg, #fff)" }} />
           <span className="hamburger-line w-4 h-0.5 rounded origin-center" style={{ background: "var(--pill-bg, #fff)" }} />

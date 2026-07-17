@@ -54,12 +54,12 @@ export default function InfoCards({ cards = defaultCards }) {
             className="h-full"
           >
             <div className="p-6 space-y-3">
-              <div className="text-violet-800 dark:text-[#2E1065]">{card.icon}</div>
-              <h3 className="text-lg font-semibold">{card.title}</h3>
+              <div className="text-violet-800 dark:text-white">{card.icon}</div>
+              <h3 className="text-lg font-semibold dark:text-white">{card.title}</h3>
               <ul className="space-y-1.5">
                 {card.items.map((item, j) => (
-                  <li key={j} className="text-sm text-zinc-600 dark:text-[#2E1065] flex items-start gap-2">
-                    <span className="mt-1.5 h-1 w-1 rounded-full bg-zinc-400 dark:text-[#2E1065] flex-shrink-0" />
+                  <li key={j} className="text-m text-black dark:text-white flex items-start gap-2">
+                    <span className="mt-1.5 h-1 w-1 rounded-full bg-black dark:bg-black flex-shrink-0" />
                     {item}
                   </li>
                 ))}

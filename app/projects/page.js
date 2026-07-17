@@ -25,7 +25,7 @@ export default function Projects() {
         clickEffect
         enableMagnetism
       /> */}
-      <h2 className="text-3xl font-bold text-center mt-24 mb-4">Featured Projects</h2>
+      <h2 className="text-3xl font-bold text-center mt-24 mb-4 dark:text-white">Featured Projects</h2>
       <ProjectShowcase items={showcaseItems} />
     </div>
   );

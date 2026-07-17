@@ -1,7 +1,7 @@
 "use client";
 import { Chart as ChartJS, ArcElement, Tooltip, Legend } from "chart.js";
 import { Doughnut } from "react-chartjs-2";
-
+import { useTheme } from "@/app/context/ThemeContext";
 ChartJS.register(ArcElement, Tooltip, Legend);
 
 const skillData = [
@@ -15,6 +15,8 @@ const skillData = [
 ];
 
 export default function SkillsChart() {
+    const { theme } = useTheme();
+  const labelColor = theme === "dark" ? "#ffffff" : "#000000";
   const data = {
     labels: skillData.map((s) => s.label),
     datasets: [
@@ -36,7 +38,7 @@ export default function SkillsChart() {
         labels: {
           padding: 16,
           usePointStyle: true,
-          color: "#888",
+             color: labelColor,
         },
       },
       tooltip: {
@@ -53,3 +55,7 @@ export default function SkillsChart() {
     </div>
   );
 }
+
+
+
+

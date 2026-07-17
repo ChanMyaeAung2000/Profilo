@@ -28,8 +28,8 @@ export default function Navbar() {
                 href={link.href}
                 className={`text-sm font-medium transition-colors hover:text-zinc-900 dark:hover:text-zinc-100 ${
                   isActive
-                    ? "text-zinc-900 dark:text-zinc-100"
-                    : "text-zinc-500 dark:text-zinc-400"
+                    ? "text-zinc-900 dark:text-white"
+                    : "text-zinc-500 dark:text-white"
                 }`}
               >
                 {link.label}

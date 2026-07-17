@@ -46,14 +46,14 @@ export default function ExperienceChart() {
         labels: {
           usePointStyle: true,
           padding: 20,
-          color: "#888",
+          color: "#000000",
         },
       },
     },
     scales: {
       x: {
-        title: { display: true, text: "Year", color: "#888" },
-        ticks: { color: "#888" },
+        title: { display: true, text: "Year", color: "#00000" },
+        ticks: { color: "black" },
         grid: { color: "rgba(0,0,0,0.06)" },
       },
       y: {
@@ -62,7 +62,7 @@ export default function ExperienceChart() {
         ticks: {
           stepSize: 1,
           callback: (v) => (v === 1 ? "Active" : ""),
-          color: "#888",
+          color: "#00000",
         },
         grid: { color: "rgba(0,0,0,0.06)" },
       },
@@ -70,7 +70,7 @@ export default function ExperienceChart() {
   };
 
   return (
-    <div className="max-w-2xl mx-auto">
+    <div className="max-w-2xl mx-auto bg-white p-5 rounded-2xl shadow-2xl">
       <Line data={data} options={options} />
     </div>
   );

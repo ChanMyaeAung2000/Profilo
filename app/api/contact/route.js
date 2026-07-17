@@ -11,7 +11,7 @@ export async function POST(request) {
       );
     }
 
-    const transporter = nodemailer.createTransport({
+    const n = nodemailer.createTransport({
       service: "gmail",
       auth: {
         user: process.env.SMTP_USER,

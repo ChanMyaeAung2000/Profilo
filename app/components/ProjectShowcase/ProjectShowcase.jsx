@@ -37,8 +37,8 @@ export default function ProjectShowcase({ items }) {
               </div>
             </div>
             <div className="flex-1 space-y-4 text-center lg:text-left">
-              <h3 className="text-2xl font-bold">{item.title}</h3>
-              <p className="text-zinc-600 dark:text-[#2E1065] leading-relaxed">{item.description}</p>
+              <h3 className="text-2xl font-bold dark:text-white">{item.title}</h3>
+              <p className="text-dark dark:text-white leading-relaxed">{item.description}</p>
               {item.tags && (
                 <div className="flex flex-wrap gap-2 justify-center lg:justify-start">
                   {item.tags.map((tag) => (
@@ -47,7 +47,7 @@ export default function ProjectShowcase({ items }) {
                 </div>
               )}
               {item.slug && (
-                <Link href={"/projects/" + item.slug} className="inline-block mt-3 px-5 py-2 rounded-full bg-purple-600 hover:bg-purple-700 text-white text-sm font-medium transition-colors">
+                <Link href={"/projects/" + item.slug} className="inline-block mt-3 px-5 py-2 rounded-full bg-purple-600 dark:bg-amber-50 dark:hover:bg-zinc-400 text-white dark:text-black hover:bg-purple-700 text-white text-sm font-medium transition-colors">
                   View Details →
                 </Link>
               )}

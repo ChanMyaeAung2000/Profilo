@@ -25,12 +25,12 @@ export default function ProjectDetail() {
       <div className="max-w-7xl mx-auto">
         <button
           onClick={() => router.back()}
-          className="mb-8 text-sm text-gray-500 dark:text-white hover:text-gray-700 dark:hover:text-gray-200 transition-colors"
+          className="mb-8 text-lg text-dark dark:text-white hover:text-gray-700 dark:hover:text-gray-200 transition-colors"
         >
           ← Back
         </button>
 
-        <h1 className="text-4xl md:text-5xl font-bold mb-4">{project.title}</h1>
+        <h1 className="text-4xl md:text-5xl font-bold mb-4 dark:text-white">{project.title}</h1>
 
         <div className="flex flex-wrap gap-2 my-8">
           {project.tags.map((tag) => (
@@ -38,27 +38,27 @@ export default function ProjectDetail() {
           ))}
         </div>
 
-        <p className="text-lg text-gray-600 dark:text-[#2E1065] mb-12 leading-relaxed">
+        <p className="text-lg text-dark dark:text-white mb-12 leading-relaxed">
           {project.longDescription}
         </p>
 
         {project.challenge && (
           <div className="mb-12">
-            <h2 className="text-2xl font-semibold mb-3">The Challenge</h2>
-            <p className="text-gray-600 dark:text-[#2E1065] leading-relaxed text-lg">{project.challenge}</p>
+            <h2 className="text-2xl font-semibold mb-3 dark:text-white">The Challenge</h2>
+            <p className="text-dark dark:text-white leading-relaxed text-lg">{project.challenge}</p>
           </div>
         )}
 
         {project.solution && (
           <div className="mb-12">
-            <h2 className="text-2xl font-semibold mb-3">The Solution</h2>
-            <p className="text-gray-600 dark:text-[#2E1065] leading-relaxed text-lg">{project.solution}</p>
+            <h2 className="text-2xl font-semibold mb-3 dark:text-white">The Solution</h2>
+            <p className="text-dark dark:text-white leading-relaxed text-lg">{project.solution}</p>
           </div>
         )}
 
         {project.images && project.images.length > 0 && (
           <div>
-            <h2 className="text-2xl font-semibold mb-6">Gallery</h2>
+            <h2 className="text-2xl font-semibold mb-6 dark:text-white">Gallery</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               {project.images.map((src, i) => (
                 <div

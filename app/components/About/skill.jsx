@@ -100,41 +100,41 @@ export default function ReliefRecovery() {
         <ul className="space-y-6 h-auto">
           <li className="flex gap-3 items-center">
             <div>
-              <BiSolidDonateHeart className="size-5 lg:size-6 text-zinc-600 dark:text-zinc-300" />
+              <BiSolidDonateHeart className="size-5 lg:size-6 text-zinc-600 dark:text-white" />
             </div>
-            <p className="text-sm text-zinc-600 dark:text-zinc-400">
+            <p className="text-sm text-zinc-600 dark:text-white">
               Our team organized a relief program to support communities affected by severe flooding.
             </p>
           </li>
           <li className="flex gap-3 items-center">
             <div>
-              <BiSolidPackage className="size-5 lg:size-6 text-zinc-600 dark:text-zinc-300" />
+              <BiSolidPackage className="size-5 lg:size-6 text-zinc-600 dark:text-white" />
             </div>
-            <p className="text-sm text-zinc-600 dark:text-zinc-400">
+            <p className="text-sm text-zinc-600 dark:text-white">
               Essential food supplies and daily necessities were carefully packed and prepared for distribution.
             </p>
           </li>
           <li className="flex gap-3 items-center">
             <div>
-              <FaHandsHelping className="size-5 lg:size-6 text-zinc-600 dark:text-zinc-300" />
+              <FaHandsHelping className="size-5 lg:size-6 text-zinc-600 dark:text-white" />
             </div>
-            <p className="text-sm text-zinc-600 dark:text-zinc-400">
+            <p className="text-sm text-zinc-600 dark:text-white">
               Volunteers worked tirelessly to ensure that help reached even the most remote areas impacted by the disaster.
             </p>
           </li>
           <li className="flex gap-3 items-center">
             <div>
-              <FaUsers className="size-5 lg:size-6 text-zinc-600 dark:text-zinc-300" />
+              <FaUsers className="size-5 lg:size-6 text-zinc-600 dark:text-white" />
             </div>
-            <p className="text-sm text-zinc-600 dark:text-zinc-400">
+            <p className="text-sm text-zinc-600 dark:text-white">
               Hundreds of flood victims, including families and children, gathered to receive aid and express their gratitude.
             </p>
           </li>
           <li className="flex gap-3 items-center">
             <div>
-              <FaStar className="size-5 lg:size-6 text-zinc-600 dark:text-zinc-300" />
+              <FaStar className="size-5 lg:size-6 text-zinc-600 dark:text-white" />
             </div>
-            <p className="text-sm text-zinc-600 dark:text-zinc-400">
+            <p className="text-sm text-zinc-600 dark:text-white">
               Through this effort, we aimed to bring hope and relief during a time of great hardship.
             </p>
           </li>

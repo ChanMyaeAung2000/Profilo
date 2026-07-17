@@ -7,8 +7,8 @@ import SkillsChart from "../components/SkillsChart/SkillsChart";
 export default function About() {
   return (
     <div className="max-w-6xl mx-auto px-4 py-20">
-      <h1 className="text-4xl font-bold tracking-tight mb-6">About Me</h1>
-      <div className="space-y-4 leading-relaxed max-w-2xl">
+      <h1 className="text-4xl font-bold tracking-tight mb-6 dark:text-white">About Me</h1>
+      <div className="space-y-4 leading-relaxed max-w-2xl text-dark dark:text-white">
         <p>
           I&apos;m a web developer with a passion for building clean, performant,
           and user-friendly applications. I enjoy working with modern
@@ -24,19 +24,19 @@ export default function About() {
         </p>
       </div>
       <div className="mt-20 overflow-hidden">
-        <h2 className="text-3xl font-bold tracking-tight mb-8">Certificates</h2>
+        <h2 className="text-3xl font-bold tracking-tight mb-8 dark:text-white">Certificates</h2>
         <CertificateSlider />
       </div>
       <div className="mt-20 overflow-hidden">
-        <h2 className="text-3xl font-bold tracking-tight mb-8">Experience</h2>
+        <h2 className="text-3xl font-bold tracking-tight mb-8 dark:text-white">Experience</h2>
         <Experience />
         <div className="mt-12 flex flex-col lg:flex-row items-center gap-8 lg:gap-12">
           <div className="w-full ">
-            <h3 className="text-xl font-semibold mb-6 text-center">Experience Timeline</h3>
+            <h3 className="text-xl font-semibold mb-6 text-center dark:text-white">Experience Timeline</h3>
             <ExperienceChart />
           </div>
           <div className="w-full lg:w-1/2">
-            <h3 className="text-xl font-semibold mb-6 text-center">Skills</h3>
+            <h3 className="text-xl font-semibold mb-6 text-center dark:text-white">Skills</h3>
             <SkillsChart />
           </div>
         </div>

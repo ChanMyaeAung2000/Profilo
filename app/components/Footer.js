@@ -47,7 +47,7 @@ export default function Footer() {
         />
       </div> */}
       <div className="py-6">
-        <div className="max-w-4xl mx-auto px-4 text-center text-sm text-zinc-500 dark:text-zinc-400">
+        <div className="max-w-4xl mx-auto px-4 text-center text-sm text-zinc-500 dark:text-white">
           &copy; {new Date().getFullYear()} Profilo. All rights reserved.
         </div>
       </div>
