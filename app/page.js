@@ -84,7 +84,7 @@ export default function Home() {
            
            <div className="flex gap-3">
             <a
-              href="https://github.com/ChanMyaeAung2000"
+              href="https://github.com/ChanMyaeAung-Developer"
               target="_blank"
               rel="noopener noreferrer"
               className="cursor-target text-zinc-600 hover:text-zinc-900 dark:text-white dark:hover:text-white transition-colors"
