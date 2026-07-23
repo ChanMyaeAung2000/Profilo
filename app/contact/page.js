@@ -114,8 +114,8 @@ export default function Contact() {
   };
 
   return (
-    <div className="max-w-7xl mx-auto px-4 pt-20 lg:pt-30 overflow-hidden" >
-      <div className="flex flex-col lg:flex-row items-center gap-0 mx-auto">
+    <div className="md:max-w-2xl lg:max-w-4xl xl:max-w-6xl mx-auto px-4 pt-20 lg:pt-30 overflow-hidden" >
+      <div className="flex flex-col lg:flex-row items-center gap-10 lg:gap-0 mx-auto">
         <div className=" w-full">
           <div className="max-w-lg mx-auto lg:mx-0 space-y-2 rounded-xl bg-white/40 dark:bg-white/10 backdrop-blur-xl p-6 border border-zinc-300/50 dark:border-zinc-700/50 shadow-lg shadow-zinc-900/10 dark:shadow-black/30">
             <h1 className="text-4xl lg:text-5xl font-bold tracking-tight dark:text-white">Get in Touch</h1>

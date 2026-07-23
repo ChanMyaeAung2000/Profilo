@@ -3,13 +3,14 @@ import { motion } from "framer-motion";
 import Tag from "@/app/components/Tag/Tag";
 
 const experiences = [
-  {
-    title: "Frontend Web Developer",
-    period: "2024 - 2026",
+   {
+    title: "Store-Man",
+    period: "2017 - 2020",
     description:
-      "Building modern web applications with Next.js, React, and Tailwind CSS. Focused on creating clean, performant, and user-friendly interfaces.",
-    icon: "💻",
+      "Managed store operations, inventory control, and team coordination. Developed leadership and organizational skills.",
+    icon: "📊",
   },
+
   {
     title: "Sale & Marketing Staff",
     period: "2020 - 2024",
@@ -17,12 +18,13 @@ const experiences = [
       "Experienced in customer engagement, product presentations, and driving sales growth. Developed strong communication and negotiation skills.",
     icon: "📈",
   },
-  {
-    title: "Store-Man",
-    period: "2017 - 2020",
+ 
+    {
+    title: "Frontend Web Developer",
+    period: "2024 - 2026",
     description:
-      "Managed store operations, inventory control, and team coordination. Developed leadership and organizational skills.",
-    icon: "📊",
+      "Building modern web applications with Next.js, React, and Tailwind CSS. Focused on creating clean, performant, and user-friendly interfaces.",
+    icon: "💻",
   },
 ];
 

@@ -13,7 +13,7 @@ export default function Projects() {
   const slugs = allProjects.map((p) => p.slug);
 
   return (
-    <div className="py-12 px-4 overflow-x-hidden">
+    <div className="py-20 px-4 lg:py-12 lg:mt-10 overflow-x-hidden md:max-w-2xl lg:max-w-4xl xl:max-w-6xl mx-auto">
       {/* <MagicBento
         items={items}
         slugs={slugs}
@@ -25,7 +25,7 @@ export default function Projects() {
         clickEffect
         enableMagnetism
       /> */}
-      <h2 className="text-3xl font-bold text-center mt-24 mb-4 dark:text-white">Featured Projects</h2>
+      <h2 className="text-3xl font-bold text-center  dark:text-white">Featured Projects</h2>
       <ProjectShowcase items={showcaseItems} />
     </div>
   );

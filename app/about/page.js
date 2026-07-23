@@ -6,7 +6,7 @@ import SkillsChart from "../components/SkillsChart/SkillsChart";
 
 export default function About() {
   return (
-    <div className="max-w-6xl mx-auto px-4 py-20">
+    <div className="md:max-w-2xl lg:max-w-4xl xl:max-w-6xl mx-auto px-4 py-20  lg:py-12 lg:mt-10 ">
       <h1 className="text-4xl font-bold tracking-tight mb-6 dark:text-white">About Me</h1>
       <div className="space-y-4 leading-relaxed max-w-2xl text-dark dark:text-white">
         <p>

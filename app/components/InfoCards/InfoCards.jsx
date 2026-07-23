@@ -13,7 +13,7 @@ const defaultCards = [
   {
     icon: <FaClipboardList className="w-8 h-8" />,
     title: "Experience",
-    items: ["2+ Years Frontend Developer", "3+ Years Sale and Marketing Staff", "2+ Years M&E Store Keeper"],
+    items: [ "2+ Years M&E Store Keeper","3+ Years Sale and Marketing Staff", "2+ Years Frontend Developer"],
   },
   {
     icon: <FaClock className="w-8 h-8" />,
