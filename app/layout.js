@@ -11,10 +11,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en" className="antialiased">
       <body className="flex flex-col font-sans bg-black">
-        <ChatProvider
-          host={process.env.NEXT_PUBLIC_CHAT_HOST}
-          site={process.env.NEXT_PUBLIC_CHAT_SITE}
-        >
+        <ChatProvider host="https://cpbxapi.agbisp.net" site="ZD9U156xHoGDdq2rovhEYhfN">
         <ThemeProvider>
           <BodyWrapper>{children}</BodyWrapper>
                 <ChatBubble />

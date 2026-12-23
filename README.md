@@ -33,13 +33,4 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
-Before deploying, add these environment variables in your Vercel project under **Settings > Environment Variables**:
-
-- `NEXT_PUBLIC_CHAT_HOST` - your chat API host
-- `NEXT_PUBLIC_CHAT_SITE` - your chat site ID
-
-Select **Production** (and **Preview** if you want chat enabled in preview deployments). These public variables are included in the client bundle during the build, so redeploy after adding or changing them. Do not put secrets in `NEXT_PUBLIC_` variables.
-
-For local development, copy `.env.example` to `.env.local` and set the same values there. `.env.local` is ignored by Git.
-
 See the [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
